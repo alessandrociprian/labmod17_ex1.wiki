@@ -11,7 +11,7 @@
 
 ### -Pongo le unità di misura in cm ed inserisco l'immagine dell'oggetto e la posiziono al centro del mio spazio 
 ### [x=0cm  y=0cm  z=0cm] Nel caso in cui l'oggetto rappresentato non sia contrato e/o parallelo agli assi dello spazio
-###  lo sistemo mediante il comando "moove" o "ruota"
+###  lo sistemo mediante il comando "move" o "ruota"
 
 ![](https://github.com/alessandrociprian/labmod17_ex1/blob/master/img/tutorial/868624_2.PNG)
 

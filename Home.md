@@ -63,3 +63,8 @@
 ### Controllando poi con "turbo Smooth" che il risultato sia ottimale potete passare ai dettagli che porteranno al termine la vostra modellazione. 
 
 ![](https://github.com/alessandrociprian/labmod17_ex1/blob/master/img/tutorial/868624_11.PNG)
+
+### Una volta ottenuta la forma e sottoposta alla docenza è nata la necessità di modificare la disposizione e il numero di loop del'oggetto.
+-Ho eliminato i loop verticali che non avevano nessuna funzione formale eliminando anche i dot rimanenti.
+-Ho unito i punti lasciti vuoti in direzione orizzontale in modo da avere facce quadrate. 
+-Nella parte della testa del cucchiaio ho taglito i loop centrali attraverso il comando cut, ho eliminato i loop in eccesso e ho unito i nuovi punti che chiudevano i loop mantenendoli solo nella parte iniziale (di testa) dell'elaborato.
